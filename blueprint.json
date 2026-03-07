@@ -1,0 +1,38 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "landingPage": "/wp-admin/",
+  "preferredVersions": {
+    "php": "8.3",
+    "wp": "latest"
+  },
+  "steps": [
+    {
+      "step": "login",
+      "username": "admin",
+      "password": "password"
+    },
+    {
+      "step": "activateTheme",
+      "themeFolderName": "my-theme"
+    },
+    {
+      "step": "rmdir",
+      "path": "/wordpress/wp-content/themes/twentytwentythree"
+    },
+    {
+      "step": "rmdir",
+      "path": "/wordpress/wp-content/themes/twentytwentyfour"
+    },
+    {
+      "step": "rmdir",
+      "path": "/wordpress/wp-content/themes/twentytwentyfive"
+    },
+    {
+      "step": "setSiteOptions",
+      "options": {
+        "blogname": "My Playground Site",
+        "blogdescription": "WordPress Playground で開発中"
+      }
+    }
+  ]
+}

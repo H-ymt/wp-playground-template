@@ -1,0 +1,9 @@
+pre-commit:
+  parallel: true
+  commands:
+    lint:
+      glob: "*.{js,ts}"
+      run: pnpm -r run lint
+    format-check:
+      glob: "*.{js,ts,css,php}"
+      run: pnpm -r run format:check

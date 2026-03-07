@@ -1,0 +1,25 @@
+{
+  "name": "wp-playground-template",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "mprocs",
+    "playground": "npx @wp-playground/cli@latest server --mount-before-install=./wp-content:/wordpress/wp-content --blueprint=./blueprint.json --login",
+    "build": "pnpm -r run build",
+    "lint": "pnpm -r run lint",
+    "lint:fix": "pnpm -r run lint:fix",
+    "format": "pnpm -r run format",
+    "format:check": "pnpm -r run format:check",
+    "clean": "rm -rf ./wp-content/database"
+  },
+  "devDependencies": {
+    "lefthook": "^2.1.2",
+    "mprocs": "^0.8.3"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "lefthook"
+    ]
+  }
+}

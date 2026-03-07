@@ -1,0 +1,5 @@
+procs:
+  playground:
+    shell: "pnpm run playground"
+  vite:
+    shell: "pnpm -r run dev"

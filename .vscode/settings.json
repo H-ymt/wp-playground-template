@@ -1,0 +1,9 @@
+{
+  "json.schemas": [
+    {
+      "fileMatch": ["blueprint.json"],
+      "url": "https://playground.wordpress.net/blueprint-schema.json"
+    }
+  ],
+  "http.proxyStrictSSL": false
+}

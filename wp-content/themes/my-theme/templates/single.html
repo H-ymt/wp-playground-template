@@ -1,0 +1,44 @@
+<!-- wp:template-part {"slug":"header","area":"header"} /-->
+
+<!-- wp:group {"tagName":"main","style":{"spacing":{"padding":{"top":"3rem","bottom":"3rem","left":"2rem","right":"2rem"}}},"layout":{"type":"constrained"}} -->
+<main class="wp-block-group" style="padding-top:3rem;padding-right:2rem;padding-bottom:3rem;padding-left:2rem">
+  <!-- wp:post-title {"level":1,"fontSize":"xx-large"} /-->
+  <!-- wp:group {"layout":{"type":"flex","flexWrap":"wrap"},"style":{"spacing":{"blockGap":"1rem"}},"fontSize":"small"} -->
+  <div class="wp-block-group has-small-font-size">
+    <!-- wp:post-date /-->
+    <!-- wp:post-author-name {"isLink":true} /-->
+    <!-- wp:post-terms {"term":"category"} /-->
+  </div>
+  <!-- /wp:group -->
+  <!-- wp:post-content {"layout":{"type":"constrained"}} /-->
+  <!-- wp:post-terms {"term":"post_tag","prefix":"タグ: "} /-->
+  <!-- wp:post-navigation-link {"type":"previous","label":"前の投稿"} /-->
+  <!-- wp:post-navigation-link {"label":"次の投稿"} /-->
+  <!-- wp:comments -->
+    <!-- wp:comments-title /-->
+    <!-- wp:comment-template -->
+      <!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"top"}} -->
+      <div class="wp-block-group">
+        <!-- wp:avatar {"size":40} /-->
+        <!-- wp:group -->
+        <div class="wp-block-group">
+          <!-- wp:comment-author-name /-->
+          <!-- wp:comment-date /-->
+          <!-- wp:comment-content /-->
+          <!-- wp:comment-reply-link /-->
+        </div>
+        <!-- /wp:group -->
+      </div>
+      <!-- /wp:group -->
+    <!-- /wp:comment-template -->
+    <!-- wp:comments-pagination -->
+      <!-- wp:comments-pagination-previous /-->
+      <!-- wp:comments-pagination-numbers /-->
+      <!-- wp:comments-pagination-next /-->
+    <!-- /wp:comments-pagination -->
+    <!-- wp:post-comments-form /-->
+  <!-- /wp:comments -->
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","area":"footer"} /-->
