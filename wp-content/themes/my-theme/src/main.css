@@ -9,6 +9,10 @@
 }
 
 @layer base {
+  html {
+    @apply [scrollbar-gutter:stable];
+  }
+
   body {
     @apply antialiased font-base;
   }
