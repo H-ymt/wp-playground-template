@@ -3,3 +3,13 @@
 @source "../templates/**/*.html";
 @source "../parts/**/*.html";
 @source "../**/*.php";
+
+@theme inline {
+  --font-base: Arial, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply antialiased font-base;
+  }
+}

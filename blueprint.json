@@ -7,6 +7,12 @@
   },
   "steps": [
     {
+      "step": "defineWpConfigConsts",
+      "consts": {
+        "WP_ENVIRONMENT_TYPE": "development"
+      }
+    },
+    {
       "step": "login",
       "username": "admin",
       "password": "password"

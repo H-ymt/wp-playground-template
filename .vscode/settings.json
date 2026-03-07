@@ -1,4 +1,7 @@
 {
+  "files.associations": {
+    "main.css": "tailwindcss"
+  },
   "json.schemas": [
     {
       "fileMatch": ["blueprint.json"],
